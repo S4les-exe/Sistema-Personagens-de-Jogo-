@@ -1,0 +1,19 @@
+@model SistemaPersonagensMVC.Models.Personagem
+
+<h2>Cadastrar Personagens Jogo</h2>
+
+<form asp-action="Criar">
+    <label>Nome:</label>
+    <input type="text" name="NomeConstrutor" class="form-control">
+
+    <label>Nivel:</label>
+    <input type="number" name="NivelConstrutor" class="form-control">
+
+    <label>Tipo do Personagem:</label>
+    <select name="TipoPersonagem" class="form-control" required>
+        <option value="Guerreiro">Guerreiro</option>
+        <option value="Mago">Mago</option>
+    </select>
+
+    <button type="submit" class="btn btn-success">Salvar</button>
+</form>
